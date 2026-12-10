@@ -1,0 +1,1 @@
+g++ static.cpp -Ofast -o static.exe -Iinclude -Llib -lraylib -lgdi32 -lwinmm

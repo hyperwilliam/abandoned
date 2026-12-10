@@ -1,0 +1,1 @@
+nessemble cpuNES.asm -o cputest.nes

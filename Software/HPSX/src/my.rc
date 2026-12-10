@@ -1,0 +1,24 @@
+ICON32 ICON "app32x32.ico"
+1 VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080904E4"
+    BEGIN
+      VALUE "CompanyName", "Made by Hyper!"
+      VALUE "FileDescription", "HyperPSX"
+      VALUE "FileVersion", "1.0"
+      VALUE "InternalName", "NextEMU"
+      VALUE "LegalCopyright", "Hyper"
+      VALUE "OriginalFilename", "NextEMU.exe"
+      VALUE "ProductName", "HC8"
+      VALUE "ProductVersion", "1.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x809, 1252
+  END
+END
