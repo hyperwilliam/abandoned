@@ -6,7 +6,13 @@ except if it's a binary or bootrom or something
 
 ## License
 
-Licensed Under the 'Unlicense', Meaning you can do whatever you want with these.
+Licensed Under the 'Unlicense', Meaning you can do whatever you want with these
+though, there's some exceptions to this, which will be mentioned in the README for that specific project
+
+## Navigating
+
+So, i'll put a README for each abandoned project, 
+the README should describe what the project was, and any other notes about it
 
 ## Pineapple
 
